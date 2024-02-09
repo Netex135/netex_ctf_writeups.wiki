@@ -9,10 +9,12 @@ a simple NMAP scan gave two open ports
 port 80 => http page
 port 22 => ssh port
 GOBUSTER
-nothing interesting pages found only static pages linked on the website
+no interesting pages found only static pages linked on the website
 <img width="668" alt="image" src="https://github.com/Netex135/netex_ctf_writeups/assets/39178516/a6ea1c94-dd07-4bd6-ac19-3529cc901ec1">
-but I checked out /pricing and found a note 
+but I checked out /pricing and found a note, maybe more notes available? 
+***
 <img width="561" alt="image" src="https://github.com/Netex135/netex_ctf_writeups/assets/39178516/205062c4-4735-4170-8add-f98b23ef2ae5">
 ***
+scanning other dirs using gobuster
 
 ***
